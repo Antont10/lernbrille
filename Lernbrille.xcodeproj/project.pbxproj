@@ -1,0 +1,386 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00C5C1AA389669BD682CBF9B /* TeilenFenster.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91E41C269828EAA5B641F202 /* TeilenFenster.swift */; };
+		2A837CB38A2EA7F32998FEE9 /* LernbrilleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6898116927BF7B08708958EA /* LernbrilleApp.swift */; };
+		75BAB3F25419BEA3F4BB84FD /* MWDATMockDevice in Frameworks */ = {isa = PBXBuildFile; productRef = 6C630B14898D2B0E998E0C10 /* MWDATMockDevice */; };
+		8D3C2328343779DD7C261776 /* MWDATCamera in Frameworks */ = {isa = PBXBuildFile; productRef = 6067E81F1650314D78D7431A /* MWDATCamera */; };
+		A8DB6FD2B685EE4F75E5073D /* LernbrilleModell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CEEB8878693CB9BF73FFFDC /* LernbrilleModell.swift */; };
+		AE0FC2E4BEDB91C4ED2CB1B3 /* BrillenVerbindung.swift in Sources */ = {isa = PBXBuildFile; fileRef = B46787682A7A6E49FC4B823D /* BrillenVerbindung.swift */; };
+		B2529500245BA6195EDC70A0 /* Sprachausgabe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DEA79A36E58FCEC6663FC11 /* Sprachausgabe.swift */; };
+		C9E963724CC5FF943F82DBFE /* Testmodus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D4A2698967441E75A42A548 /* Testmodus.swift */; };
+		D0A06CB5255A479121F74D91 /* MWDATCore in Frameworks */ = {isa = PBXBuildFile; productRef = F1238D5BE7C9DBF15D0870AC /* MWDATCore */; };
+		F823C8819C31E11A18620038 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E961D740879B2478C636164 /* ContentView.swift */; };
+		FF827B1D78B44CC99AA5B26F /* FotoAblage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00A62A9C96EDB7BFA29E5DBF /* FotoAblage.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00A62A9C96EDB7BFA29E5DBF /* FotoAblage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FotoAblage.swift; sourceTree = "<group>"; };
+		0E961D740879B2478C636164 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1D4A2698967441E75A42A548 /* Testmodus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Testmodus.swift; sourceTree = "<group>"; };
+		4DEA79A36E58FCEC6663FC11 /* Sprachausgabe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sprachausgabe.swift; sourceTree = "<group>"; };
+		52F6A0DB6272E3DB9F6B6CEB /* Lernbrille.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Lernbrille.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6898116927BF7B08708958EA /* LernbrilleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LernbrilleApp.swift; sourceTree = "<group>"; };
+		8CEEB8878693CB9BF73FFFDC /* LernbrilleModell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LernbrilleModell.swift; sourceTree = "<group>"; };
+		91E41C269828EAA5B641F202 /* TeilenFenster.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeilenFenster.swift; sourceTree = "<group>"; };
+		B46787682A7A6E49FC4B823D /* BrillenVerbindung.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrillenVerbindung.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9822805E372C40883B5EEC2D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0A06CB5255A479121F74D91 /* MWDATCore in Frameworks */,
+				8D3C2328343779DD7C261776 /* MWDATCamera in Frameworks */,
+				75BAB3F25419BEA3F4BB84FD /* MWDATMockDevice in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		54119FC2E1822D56EDC5FC69 = {
+			isa = PBXGroup;
+			children = (
+				FD394BD03BB4AD1F1CDB767F /* Swift-Dateien */,
+				EA0B69F0B601B2C61A033744 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EA0B69F0B601B2C61A033744 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				52F6A0DB6272E3DB9F6B6CEB /* Lernbrille.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FD394BD03BB4AD1F1CDB767F /* Swift-Dateien */ = {
+			isa = PBXGroup;
+			children = (
+				B46787682A7A6E49FC4B823D /* BrillenVerbindung.swift */,
+				0E961D740879B2478C636164 /* ContentView.swift */,
+				00A62A9C96EDB7BFA29E5DBF /* FotoAblage.swift */,
+				6898116927BF7B08708958EA /* LernbrilleApp.swift */,
+				8CEEB8878693CB9BF73FFFDC /* LernbrilleModell.swift */,
+				4DEA79A36E58FCEC6663FC11 /* Sprachausgabe.swift */,
+				91E41C269828EAA5B641F202 /* TeilenFenster.swift */,
+				1D4A2698967441E75A42A548 /* Testmodus.swift */,
+			);
+			name = "Swift-Dateien";
+			path = "Lernbrille/Swift-Dateien";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BDE98772DCC4DF1D0DE3E8EE /* Lernbrille */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5AC102405382E3FE942FA6CA /* Build configuration list for PBXNativeTarget "Lernbrille" */;
+			buildPhases = (
+				86438CC5179BA910A67FBF1D /* Sources */,
+				9822805E372C40883B5EEC2D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Lernbrille;
+			packageProductDependencies = (
+				F1238D5BE7C9DBF15D0870AC /* MWDATCore */,
+				6067E81F1650314D78D7431A /* MWDATCamera */,
+				6C630B14898D2B0E998E0C10 /* MWDATMockDevice */,
+			);
+			productName = Lernbrille;
+			productReference = 52F6A0DB6272E3DB9F6B6CEB /* Lernbrille.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6EA1279F5FA4E0F1B479AA88 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					BDE98772DCC4DF1D0DE3E8EE = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D7DB242FFC739081195357FD /* Build configuration list for PBXProject "Lernbrille" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 54119FC2E1822D56EDC5FC69;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E61F1AFB19D34FA0AD79FC1B /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EA0B69F0B601B2C61A033744 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BDE98772DCC4DF1D0DE3E8EE /* Lernbrille */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		86438CC5179BA910A67FBF1D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AE0FC2E4BEDB91C4ED2CB1B3 /* BrillenVerbindung.swift in Sources */,
+				F823C8819C31E11A18620038 /* ContentView.swift in Sources */,
+				FF827B1D78B44CC99AA5B26F /* FotoAblage.swift in Sources */,
+				2A837CB38A2EA7F32998FEE9 /* LernbrilleApp.swift in Sources */,
+				A8DB6FD2B685EE4F75E5073D /* LernbrilleModell.swift in Sources */,
+				B2529500245BA6195EDC70A0 /* Sprachausgabe.swift in Sources */,
+				00C5C1AA389669BD682CBF9B /* TeilenFenster.swift in Sources */,
+				C9E963724CC5FF943F82DBFE /* Testmodus.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0DE4E8E1C192B5C8F1A5B8FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		61FD901B512FC98360BD0651 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Lernbrille/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Lernbrille;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.lernbrille.app;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6E5ECD737737CDDBDC7742D2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		924189389F971CE9C500CDB0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Lernbrille/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Lernbrille;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.lernbrille.app;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5AC102405382E3FE942FA6CA /* Build configuration list for PBXNativeTarget "Lernbrille" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				61FD901B512FC98360BD0651 /* Debug */,
+				924189389F971CE9C500CDB0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D7DB242FFC739081195357FD /* Build configuration list for PBXProject "Lernbrille" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0DE4E8E1C192B5C8F1A5B8FE /* Debug */,
+				6E5ECD737737CDDBDC7742D2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E61F1AFB19D34FA0AD79FC1B /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/meta/meta-wearables-dat-ios";
+			requirement = {
+				kind = exactVersion;
+				version = 1.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6067E81F1650314D78D7431A /* MWDATCamera */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E61F1AFB19D34FA0AD79FC1B /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATCamera;
+		};
+		6C630B14898D2B0E998E0C10 /* MWDATMockDevice */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E61F1AFB19D34FA0AD79FC1B /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATMockDevice;
+		};
+		F1238D5BE7C9DBF15D0870AC /* MWDATCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E61F1AFB19D34FA0AD79FC1B /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6EA1279F5FA4E0F1B479AA88 /* Project object */;
+}

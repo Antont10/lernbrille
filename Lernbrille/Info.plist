@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- URL-Schema: So springt Meta AI nach der Verknüpfung zur App zurück -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>lernbrille</string>
+			</array>
+		</dict>
+	</array>
+
+	<!-- Einstellungen für das Meta Wearables Device Access Toolkit -->
+	<key>MWDAT</key>
+	<dict>
+		<key>AppLinkURLScheme</key>
+		<string>lernbrille://</string>
+		<!-- Entwicklermodus: 0 bedeutet „keine App-ID“ -->
+		<key>MetaAppID</key>
+		<string>0</string>
+		<key>ClientToken</key>
+		<string></string>
+		<key>TeamID</key>
+		<string>$(DEVELOPMENT_TEAM)</string>
+		<!-- Keine Nutzungs- und Absturzdaten an Meta senden -->
+		<key>Analytics</key>
+		<dict>
+			<key>OptOut</key>
+			<true/>
+		</dict>
+	</dict>
+
+	<!-- Verbindung zur Brille. Das SDK prüft diese Einträge beim Start
+	     (Bluetooth LE, Bluetooth Classic, WLAN); fehlt einer, findet es keine Verbindung. -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>processing</string>
+		<string>bluetooth-central</string>
+		<string>bluetooth-peripheral</string>
+		<string>external-accessory</string>
+	</array>
+	<key>UISupportedExternalAccessoryProtocols</key>
+	<array>
+		<string>com.meta.ar.wearable</string>
+	</array>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Lernbrille findet deine Brille über WLAN und verbindet sich mit ihr.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_bonjour._tcp</string>
+	</array>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Lernbrille verbindet sich über Bluetooth mit deiner Ray-Ban-Meta-Brille.</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>Lernbrille verbindet sich über Bluetooth mit deiner Ray-Ban-Meta-Brille.</string>
+
+	<!-- Fotos-App -->
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Lernbrille sichert deine Fotos von Übungsblättern in der Fotos-App.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Nur für das Album „Lernbrille“: Um das Album anzulegen und Fotos hineinzulegen, braucht die App vollen Zugriff.</string>
+</dict>
+</plist>
